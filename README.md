@@ -28,7 +28,7 @@ With growing dependence on smartphones, excessive usage — especially late-nigh
 - Selected features using correlation analysis and Random Forest feature importance
 - Split data into 80% training / 20% testing
 
-# 🔬 Methodology
+#  Methodology
 
 The project follows a structured Machine Learning pipeline.
 
