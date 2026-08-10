@@ -2,7 +2,7 @@
 
 A machine learning project that analyzes smartphone usage behavior — screen time, notification frequency, and usage irregularities — to predict **sleep disruption levels** (regression) and classify **attention fragmentation** (classification) into Low / Moderate / High categories.
 
-Submitted as part of the course **Supervised and Unsupervised Learning**, Computer Science & Engineering (AI & ML), Chitkara University.
+The project was developed as part of the **Supervised and Unsupervised Learning** course in the CSE AI&ML program at Chitkara University.
 
 ## Overview
 
